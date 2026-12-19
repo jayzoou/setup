@@ -1,0 +1,13 @@
+{
+  "workbench.colorTheme": "Dark 2026",
+  "workbench.iconTheme": "vs-seti",
+  "workbench.productIconTheme": "Default",
+
+  "editor.fontFamily": "Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontSize": 12,
+  "editor.fontWeight": "normal",
+  "editor.fontLigatures": false,
+  "editor.letterSpacing": 0,
+
+  "workbench.editor.languageDetection": false
+}

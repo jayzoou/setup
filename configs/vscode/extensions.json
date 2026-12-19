@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "ms-python.vscode-python-envs",
+    "ritwickdey.LiveServer",
+    "cmstead.js-codeformer",
+    "chris-noring.node-snippets",
+    "yzhang.markdown-all-in-one",
+    "shd101wyy.markdown-preview-enhanced",
+    "redhat.vscode-yaml"
+  ]
+}
